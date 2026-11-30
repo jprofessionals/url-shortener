@@ -4,7 +4,7 @@ version = "0.1.0"
 edition.workspace = true
 
 [dependencies]
-axum = "0.7"
+axum = "0.8"
 hyper = { version = "1", features = ["client", "http1", "http2"] }
 serde.workspace = true
 tokio.workspace = true
