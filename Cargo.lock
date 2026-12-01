@@ -1080,7 +1080,7 @@ name = "google-auth"
 version = "0.1.0"
 dependencies = [
  "aws-lc-rs",
- "base64 0.22.1",
+ "base64 0.23.1",
  "jsonwebtoken",
  "reqwest",
  "serde",
@@ -1481,7 +1481,7 @@ name = "lambda-admin"
 version = "0.1.0"
 dependencies = [
  "aws-dynamo",
- "base64 0.22.1",
+ "base64 0.23.1",
  "chrono",
  "domain",
  "google-auth",
